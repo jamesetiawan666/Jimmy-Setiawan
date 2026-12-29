@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jimmy Setiawan — Penulis &amp; Perangkum Buku Pilihan</title>
+  <meta name="description" content="Profil resmi Jimmy Setiawan, penulis perangkum buku non-fiksi sejarah, sains, dan filsafat. Temukan intisari tajam dari buku-buku besar dunia." />
+  <link rel="icon" type="image/png" href="assets/logo-book-dark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Top Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="max-w-6xl mx-auto h-full px-5 sm:px-8 flex items-center justify-between gap-4">
+      <a href="#beranda" class="inline-flex items-center gap-3 text-[#141210] no-underline group min-h-[44px]" aria-label="Beranda Jimmy Setiawan">
+        <img src="assets/logo-book-dark.png" alt="Logo buku terbuka Jimmy Setiawan" class="h-7 w-auto transition-transform duration-300 group-hover:scale-105" />
+        <span class="font-display text-lg tracking-[0.12em] uppercase font-medium hidden sm:inline">Jimmy Setiawan</span>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-7">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#rangkuman" class="nav-link">Rangkuman</a>
+        <a href="#metode" class="nav-link">Metode</a>
+        <a href="#komunitas" class="nav-link">Komunitas</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="openBookmarkDrawer(this)"
+          aria-label="Buka daftar baca tersimpan"
+          class="min-h-[44px] px-3.5 rounded-full border border-[#141210]/15 bg-white/70 hover:bg-[#070707] hover:text-white text-[#141210] inline-flex items-center gap-2 text-xs font-medium tracking-[0.12em] uppercase transition-colors cursor-pointer"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1z" />
+          </svg>
+          <span class="hidden sm:inline">Daftar Baca</span>
+          <span id="bookmark-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-[#9A5524] text-white text-[11px] font-semibold">0</span>
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Buka menu navigasi"
+          class="md:hidden w-11 h-11 inline-flex items-center justify-center rounded-full border border-[#141210]/15 bg-white/70 text-[#141210] cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#FAF5F1] border-b border-[#E6DBD3] px-5 py-4">
+      <nav aria-label="Navigasi seluler" class="flex flex-col gap-1">
+        <a href="#beranda" class="py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#141210] border-b border-[#E6DBD3]/70 no-underline">Beranda</a>
+        <a href="#tentang" class="py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#141210] border-b border-[#E6DBD3]/70 no-underline">Tentang</a>
+        <a href="#rangkuman" class="py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#141210] border-b border-[#E6DBD3]/70 no-underline">Rangkuman</a>
+        <a href="#metode" class="py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#141210] border-b border-[#E6DBD3]/70 no-underline">Metode</a>
+        <a href="#komunitas" class="py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#141210] no-underline">Komunitas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- HERO SECTION: Warm Parchment Editorial Composition -->
+    <section id="beranda" class="hero-section">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-10 lg:pt-12">
+        <div class="relative grid grid-cols-1 lg:grid-cols-12 items-end gap-6 lg:gap-0 min-h-[540px] lg:min-h-[640px]">
+
+          <!-- Left Display Typography & Primary CTA -->
+          <div class="lg:col-span-4 z-20 flex flex-col justify-start self-stretch pb-4 lg:pb-36">
+            <div class="pt-2 lg:pt-10">
+              <p class="text-[11px] uppercase tracking-[0.26em] text-[#7D441B] font-semibold mb-3">
+                Penulis &amp; Kurator Intisari Buku
+              </p>
+              <h1 class="hero-display-name text-5xl sm:text-6xl lg:text-[4.5rem] uppercase">
+                Jimmy<br />Setiawan
+              </h1>
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a
+                  href="#rangkuman"
+                  class="min-h-[44px] inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#070707] text-[#F7F3EF] text-[11px] font-medium uppercase tracking-[0.16em] no-underline hover:bg-[#9A5524] transition-colors shadow-lg"
+                >
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1z" />
+                  </svg>
+                  <span>Jelajahi Rangkuman</span>
+                </a>
+              </div>
+
+              <a
+                href="#tentang"
+                class="hidden lg:inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-[#524B45] hover:text-[#141210] no-underline mt-10 w-fit"
+              >
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Gulir ke Bawah</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Studio Author Portrait (Moved Second Photo to Hero Headline) -->
+          <div class="lg:col-span-5 z-10 hero-portrait-wrap lg:-mx-4 pt-2 lg:pt-4">
+            <div class="hero-portrait-frame">
+              <img
+                src="assets/editorial-feature.jpg"
+                alt="Potret studio profesional Jimmy Setiawan sebagai penulis dan perangkum buku"
+                class="hero-portrait-img"
+              />
+              <!-- Subtle Laurel Recognition Badges anchored cleanly over bottom fade -->
+              <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2.5 z-20 whitespace-nowrap">
+                <div class="laurel-badge">
+                  <svg class="w-3.5 h-3.5 text-[#E5B486]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M7 20c-3-3-4-7-3-12 3 1 6 3 7 6M17 20c3-3 4-7 3-12-3 1-6 3-7 6" stroke-linecap="round" />
+                  </svg>
+                  <span>120+ Buku Dibedah</span>
+                </div>
+                <div class="laurel-badge hidden sm:inline-flex">
+                  <svg class="w-3.5 h-3.5 text-[#E5B486]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                  </svg>
+                  <span>Kurator Non-Fiksi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Subtitle & Signature Discipline -->
+          <div class="lg:col-span-3 z-20 flex flex-col lg:items-end lg:text-right justify-end pb-10 lg:pb-24">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-[#7D441B] font-semibold mb-1.5">
+              Fokus Karya
+            </p>
+            <p class="font-display text-4xl sm:text-5xl leading-[0.98] font-medium text-[#1A1410]">
+              Perangkum<br />Buku
+            </p>
+            <p class="mt-4 text-sm text-[#433A33] max-w-[240px] leading-relaxed">
+              Menyaring buku sejarah, sains, dan filsafat dunia menjadi bacaan 15 menit yang tetap kaya makna.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK EDITORIAL SHOWCASE & OVERLAPPING LATEST PUBLISH CARD -->
+    <section id="tentang" class="dark-editorial dark-section pt-10 pb-20 sm:pb-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <!-- Upper Row: Overlapping Latest Monograph Card + Massive Editorial Headline -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Straddling Latest Publish Card -->
+          <div class="lg:col-span-4 lg:-mt-32 z-30">
+            <p class="text-[11px] uppercase tracking-[0.22em] text-[#D7C4B6] lg:text-[#5B4739] font-semibold mb-3 text-center lg:text-left">
+              Terbitan Terbaru
+            </p>
+            <div class="monograph-card max-w-[300px] mx-auto lg:mx-0">
+              <div class="relative aspect-[3/4]">
+                <img
+                  src="assets/natural-author.jpg"
+                  alt="Foto dokumenter natural Jimmy Setiawan di ruang baca bersama buku dan catatan tangan"
+                  class="w-full h-full object-cover object-top"
+                />
+                <div class="monograph-overlay absolute inset-0 flex flex-col justify-between p-5">
+                  <div class="flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-[#F2DFCE]/90">
+                    <span>Edisi Kurasi 2026</span>
+                    <img src="assets/logo-book-light.png" alt="" class="h-3.5 w-auto opacity-85" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <p class="font-display text-3xl leading-[0.95] text-white tracking-wide uppercase">
+                      Jimmy<br />Setiawan
+                    </p>
+                    <p class="mt-2 pt-2 border-t border-white/25 text-[10px] uppercase tracking-[0.18em] text-[#E5B486]">
+                      Antologi Intisari Pemikiran Dunia
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="mt-5 text-sm text-[#BDB4AC] leading-relaxed max-w-[300px] mx-auto lg:mx-0 text-center lg:text-left">
+              Jimmy Setiawan merangkum karya-karya besar non-fiksi dari sudut pandang pembaca kritis — menjaga ruh argumen penulis asli sambil menjadikannya mudah dicerna di tengah rutinitas modern.
+            </p>
+          </div>
+
+          <!-- Right Column: Expressive Editorial Display Headline -->
+          <div class="lg:col-span-8 lg:pt-12 flex flex-col lg:items-end lg:text-right">
+            <h2 class="font-display text-5xl sm:text-7xl lg:text-[5.4rem] leading-[0.95] font-normal text-white tracking-tight reveal">
+              Gema<br />Gagasan
+            </h2>
+            <a
+              href="#rangkuman"
+              class="mt-6 inline-flex items-center gap-2.5 text-[11px] uppercase tracking-[0.2em] text-[#E5B486] hover:text-white transition-colors no-underline"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4.5L5 21V5a1 1 0 0 1 1-1z" />
+              </svg>
+              <span>Mulai Membaca Intisari</span>
+            </a>
+
+            <!-- Quick Literary Metrics -->
+            <div class="mt-10 grid grid-cols-3 gap-6 sm:gap-10 pt-8 border-t border-white/12 w-full max-w-lg lg:text-right">
+              <div>
+                <p class="font-display text-3xl sm:text-4xl text-white">120+</p>
+                <p class="text-[11px] uppercase tracking-[0.14em] text-[#A89E96] mt-1">Buku Dirangkum</p>
+              </div>
+              <div>
+                <p class="font-display text-3xl sm:text-4xl text-white">15 mnt</p>
+                <p class="text-[11px] uppercase tracking-[0.14em] text-[#A89E96] mt-1">Rata-rata Baca</p>
+              </div>
+              <div>
+                <p class="font-display text-3xl sm:text-4xl text-white">18rb+</p>
+                <p class="text-[11px] uppercase tracking-[0.14em] text-[#A89E96] mt-1">Pembaca Aktif</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Author Manifesto Statement (Exact Reference Highlight Treatment) -->
+        <div class="mt-16 sm:mt-24 pt-12 border-t border-white/10 max-w-4xl reveal">
+          <p class="font-display text-2xl sm:text-4xl lg:text-[2.65rem] leading-[1.35] uppercase tracking-[0.03em] text-[#F7F3EF]">
+            Jimmy Setiawan adalah penulis perangkum buku yang
+            <span class="manifesto-highlight">membedah karya besar dunia menjadi intisari bermakna</span>
+            bagi para pembaca yang mencintai kedalaman ilmu.
+          </p>
+
+          <div class="mt-9 flex flex-wrap items-center gap-5">
+            <button
+              type="button"
+              onclick="openStoryModal(this)"
+              class="group inline-flex items-center gap-4 bg-transparent border-0 p-0 text-left cursor-pointer"
+            >
+              <span class="w-12 h-12 rounded-full bg-white text-[#070707] inline-flex items-center justify-center transition-transform duration-300 group-hover:scale-105 group-hover:bg-[#E5B486]">
+                <svg class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+              </span>
+              <span>
+                <span class="block text-xs font-semibold uppercase tracking-[0.18em] text-white group-hover:text-[#E5B486] transition-colors">
+                  Kenal Lebih Dekat
+                </span>
+                <span class="block text-xs text-[#A89E96] mt-0.5">
+                  Kisah &amp; Filosofi Merangkum · 3 Menit Baca
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRISP EDITORIAL TICKER STRIP -->
+    <div class="ticker-band py-4" aria-label="Sorotan bidang kurasi buku">
+      <div class="ticker-track">
+        <div class="flex items-center gap-10 pr-10 text-[11px] font-medium uppercase tracking-[0.22em] text-[#3A342F]">
+          <span>Rangkuman Mendalam</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+          <span>Kurasi Non-Fiksi</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+          <span>Sejarah &amp; Sains</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+          <span>Filsafat Modern</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+          <span>Intisari Terstruktur</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+          <span>Wawasan Pembaca</span>
+          <span class="text-[#9A5524]" aria-hidden="true">✦</span>
+        </div>
+        <div class="flex items-center gap-10 pr-10 text-[11px] font-medium uppercase tracking-[0.22em] text-[#3A342F]" aria-hidden="true">
+          <span>Rangkuman Mendalam</span>
+          <span class="text-[#9A5524]">✦</span>
+          <span>Kurasi Non-Fiksi</span>
+          <span class="text-[#9A5524]">✦</span>
+          <span>Sejarah &amp; Sains</span>
+          <span class="text-[#9A5524]">✦</span>
+          <span>Filsafat Modern</span>
+          <span class="text-[#9A5524]">✦</span>
+          <span>Intisari Terstruktur</span>
+          <span class="text-[#9A5524]">✦</span>
+          <span>Wawasan Pembaca</span>
+          <span class="text-[#9A5524]">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED BOOK SUMMARIES GALLERY (01 / 02 / 03 Staggered Reference Layout) -->
+    <section id="rangkuman" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <!-- Centered Editorial Heading with Jimmy's Open-Book Crest -->
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 reveal">
+          <img src="assets/logo-book-dark.png" alt="" class="h-7 w-auto mx-auto mb-4 opacity-90" aria-hidden="true" />
+          <p class="text-[11px] uppercase tracking-[0.24em] text-[#9A5524] font-semibold mb-2">
+            Koleksi Kurasi Pilihan
+          </p>
+          <h2 class="font-display text-4xl sm:text-6xl uppercase tracking-[0.04em] text-[#141210] font-normal">
+            Buku Rangkuman Pilihan
+          </h2>
+          <p class="mt-4 text-sm sm:text-base text-[#524B45] leading-relaxed">
+            Klik sampul atau tombol <strong>Baca Rangkuman</strong> untuk menikmati ruang baca bebas distraksi lengkap dengan pilar gagasan utama, kutipan pilihan, dan refleksi kritis.
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-12 lg:mb-20">
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter kategori buku">
+            <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">Semua (3)</button>
+            <button type="button" class="filter-pill" data-filter="sejarah" aria-pressed="false">Sejarah &amp; Evolusi</button>
+            <button type="button" class="filter-pill" data-filter="masa-depan" aria-pressed="false">Masa Depan</button>
+            <button type="button" class="filter-pill" data-filter="filsafat" aria-pressed="false">Filsafat &amp; Sains</button>
+          </div>
+
+          <div class="relative min-w-[240px]">
+            <label for="book-search" class="sr-only">Cari judul atau penulis buku</label>
+            <svg class="w-4 h-4 text-[#6E655E] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input
+              id="book-search"
+              type="search"
+              placeholder="Cari judul atau penulis..."
+              class="w-full min-h-[44px] pl-11 pr-4 rounded-full border border-[#E6DBD3] bg-[#FAF5F1]/60 text-sm text-[#141210] placeholder:text-[#786F68] focus:bg-white transition-colors"
+            />
+          </div>
+        </div>
+
+        <!-- 01 / 02 / 03 Staggered Books Grid -->
+        <div id="books-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8 items-stretch"></div>
+
+        <!-- Empty Search State -->
+        <div id="books-empty" class="hidden text-center py-14 px-6 bg-[#FAF5F1] rounded-md border border-[#E6DBD3]">
+          <p class="font-display text-2xl text-[#141210] mb-2">Judul belum ditemukan</p>
+          <p class="text-sm text-[#524B45]">Coba kata kunci lain atau pilih kategori <strong>Semua</strong> untuk melihat seluruh koleksi rangkuman Jimmy Setiawan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- METODE MERANGKUM SECTION -->
+    <section id="metode" class="py-20 sm:py-24 bg-[#FAF5F1] border-y border-[#E6DBD3]">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+          <div>
+            <p class="text-[11px] uppercase tracking-[0.24em] text-[#9A5524] font-semibold mb-2">
+              Standar Kurasi Jimmy Setiawan
+            </p>
+            <h2 class="font-display text-4xl sm:text-5xl text-[#141210] font-normal leading-tight">
+              Bukan Sekadar Ringkasan Pendek,<br class="hidden sm:inline" /> Melainkan Peta Pemikiran
+            </h2>
+          </div>
+          <p class="text-sm text-[#524B45] max-w-md leading-relaxed">
+            Setiap buku tebal melewati proses pembacaan teliti selama 10–15 jam agar esensi ilmiah dan nuansa argumen penulis aslinya tetap utuh.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white p-7 rounded-sm border border-[#E6DBD3] reveal">
+            <span class="font-display text-3xl text-[#9A5524]">01</span>
+            <h3 class="font-display text-2xl text-[#141210] mt-3 mb-2">Pembacaan Analitis</h3>
+            <p class="text-sm text-[#524B45] leading-relaxed">Membaca tuntas setiap bab beserta studi kasus dan catatan kaki tanpa mengambil jalan pintas.</p>
+          </div>
+          <div class="bg-white p-7 rounded-sm border border-[#E6DBD3] reveal">
+            <span class="font-display text-3xl text-[#9A5524]">02</span>
+            <h3 class="font-display text-2xl text-[#141210] mt-3 mb-2">Pemetaan Argumen</h3>
+            <p class="text-sm text-[#524B45] leading-relaxed">Memisahkan tesis inti dari pengulangan sehingga alur logika buku terlihat jernih dalam empat pilar.</p>
+          </div>
+          <div class="bg-white p-7 rounded-sm border border-[#E6DBD3] reveal">
+            <span class="font-display text-3xl text-[#9A5524]">03</span>
+            <h3 class="font-display text-2xl text-[#141210] mt-3 mb-2">Bahasa yang Mengalir</h3>
+            <p class="text-sm text-[#524B45] leading-relaxed">Menerjemahkan konsep filsafat dan sains kompleks ke bahasa Indonesia yang hangat, elegan, dan membumi.</p>
+          </div>
+          <div class="bg-white p-7 rounded-sm border border-[#E6DBD3] reveal">
+            <span class="font-display text-3xl text-[#9A5524]">04</span>
+            <h3 class="font-display text-2xl text-[#141210] mt-3 mb-2">Refleksi Kritis</h3>
+            <p class="text-sm text-[#524B45] leading-relaxed">Menutup setiap rangkuman dengan catatan reflektif dan poin praktis yang relevan dengan kehidupan pembaca.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS & READER COMMUNITY NEWSLETTER -->
+    <section id="komunitas" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- Left: Reader Testimonials Carousel (Accessible Controls) -->
+          <div class="lg:col-span-6 reveal">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-[#9A5524] font-semibold mb-2">
+              Suara Para Pembaca
+            </p>
+            <h2 class="font-display text-4xl sm:text-5xl text-[#141210] font-normal mb-8">
+              Dipercaya oleh Pencinta Buku
+            </h2>
+
+            <div class="p-7 sm:p-9 bg-[#FAF5F1] border border-[#E6DBD3] rounded-sm" aria-live="polite">
+              <svg class="w-8 h-8 text-[#9A5524]/40 mb-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.5 8H6a3 3 0 0 0-3 3v5a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3v-3a1 1 0 0 0-1-1H7v-1a1 1 0 0 1 1-1h1.5a1 1 0 0 0 0-2zm10 0H16a3 3 0 0 0-3 3v5a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3v-3a1 1 0 0 0-1-1h-3v-1a1 1 0 0 1 1-1h1.5a1 1 0 0 0 0-2z" />
+              </svg>
+              <blockquote id="testimonial-quote" class="font-reading text-lg sm:text-xl leading-relaxed text-[#141210] m-0"></blockquote>
+              <div class="mt-6 pt-5 border-t border-[#E6DBD3] flex items-center justify-between gap-4">
+                <div>
+                  <p id="testimonial-name" class="font-semibold text-sm text-[#141210]"></p>
+                  <p id="testimonial-role" class="text-xs text-[#6E655E] mt-0.5"></p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onclick="stepTestimonial(-1)"
+                    aria-label="Ulasan sebelumnya"
+                    class="w-11 h-11 rounded-full border border-[#D8C9BE] bg-white text-[#141210] hover:bg-[#070707] hover:text-white inline-flex items-center justify-center transition-colors cursor-pointer"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </button>
+                  <button
+                    type="button"
+                    onclick="stepTestimonial(1)"
+                    aria-label="Ulasan berikutnya"
+                    class="w-11 h-11 rounded-full border border-[#D8C9BE] bg-white text-[#141210] hover:bg-[#070707] hover:text-white inline-flex items-center justify-center transition-colors cursor-pointer"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  </button>
+                </div>
+              </div>
+              <p id="testimonial-status" class="text-[11px] uppercase tracking-[0.16em] text-[#6E655E] mt-3"></p>
+            </div>
+          </div>
+
+          <!-- Right: Weekly Summary Newsletter & Book Request -->
+          <div class="lg:col-span-6 reveal">
+            <div class="p-8 sm:p-10 bg-[#070707] text-[#F7F3EF] rounded-sm dark-section">
+              <div class="flex items-center gap-3 mb-4">
+                <img src="assets/logo-book-light.png" alt="" class="h-5 w-auto" aria-hidden="true" />
+                <span class="text-[11px] uppercase tracking-[0.22em] text-[#E5B486] font-semibold">Buletin Mingguan Gratis</span>
+              </div>
+              <h3 class="font-display text-3xl sm:text-4xl text-white font-normal leading-tight">
+                Satu Intisari Buku Besar Setiap Minggu Pagi
+              </h3>
+              <p class="mt-3 text-sm text-[#BDB4AC] leading-relaxed">
+                Bergabunglah bersama ribuan pembaca yang menikmati catatan buku mendalam langsung di kotak masuk — tanpa spam, bisa berhenti kapan saja.
+              </p>
+
+              <form id="reader-newsletter-form" class="mt-7 space-y-4" novalidate>
+                <div>
+                  <label for="reader-email" class="block text-xs uppercase tracking-[0.14em] text-[#D7CCC3] mb-2">
+                    Alamat Email Anda <span class="text-[#E5B486]">*</span>
+                  </label>
+                  <input
+                    id="reader-email"
+                    type="email"
+                    required
+                    placeholder="nama@email.com"
+                    class="w-full min-h-[46px] px-4 rounded-sm bg-white/10 border border-white/20 text-white placeholder:text-[#9A9088] text-sm focus:bg-white/15"
+                  />
+                </div>
+
+                <div>
+                  <label for="book-suggestion" class="block text-xs uppercase tracking-[0.14em] text-[#D7CCC3] mb-2">
+                    Usulkan Buku untuk Dirangkum (Opsional)
+                  </label>
+                  <input
+                    id="book-suggestion"
+                    type="text"
+                    placeholder="Contoh: Thinking, Fast and Slow — Daniel Kahneman"
+                    class="w-full min-h-[46px] px-4 rounded-sm bg-white/10 border border-white/20 text-white placeholder:text-[#9A9088] text-sm focus:bg-white/15"
+                  />
+                </div>
+
+                <p id="form-error" role="alert" class="hidden text-xs text-[#FCA5A5]"></p>
+                <p id="form-success" role="status" class="hidden text-xs text-[#A7F3D0] bg-emerald-950/60 border border-emerald-700/50 p-3 rounded-sm"></p>
+
+                <button
+                  type="submit"
+                  class="w-full min-h-[48px] bg-[#F1E4DB] text-[#070707] hover:bg-[#E5B486] font-semibold text-xs uppercase tracking-[0.18em] rounded-full transition-colors cursor-pointer"
+                >
+                  Langganan Rangkuman Mingguan
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="bg-[#070707] text-[#BDB4AC] border-t border-white/10 py-14 dark-section">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <img src="assets/logo-book-light.png" alt="Logo Jimmy Setiawan" class="h-7 w-auto" />
+            <span class="font-display text-2xl text-white tracking-[0.1em] uppercase">Jimmy Setiawan</span>
+          </div>
+          <p class="text-sm text-[#A89E96] max-w-md">
+            Penulis &amp; Perangkum Buku Non-Fiksi. Menghadirkan kejernihan gagasan besar dunia untuk para pembaca Indonesia.
+          </p>
+        </div>
+
+        <nav aria-label="Navigasi footer" class="flex flex-wrap gap-6 text-xs uppercase tracking-[0.16em]">
+          <a href="#beranda" class="text-[#D7CCC3] hover:text-[#E5B486] no-underline transition-colors">Beranda</a>
+          <a href="#tentang" class="text-[#D7CCC3] hover:text-[#E5B486] no-underline transition-colors">Tentang</a>
+          <a href="#rangkuman" class="text-[#D7CCC3] hover:text-[#E5B486] no-underline transition-colors">Rangkuman</a>
+          <a href="#metode" class="text-[#D7CCC3] hover:text-[#E5B486] no-underline transition-colors">Metode</a>
+          <a href="#komunitas" class="text-[#D7CCC3] hover:text-[#E5B486] no-underline transition-colors">Buletin</a>
+        </nav>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8E847C]">
+        <p>© 2026 Jimmy Setiawan. Dirancang dengan kecintaan pada literasi.</p>
+        <p>Setiap rangkuman adalah interpretasi analitis — dukung penulis asli dengan membeli bukunya.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE BOOK SUMMARY READER MODAL (Sanctuary Multi-Chapter Reader) -->
+  <div id="reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reader-header-title" aria-hidden="true">
+    <div id="reader-panel" class="modal-panel reader-theme-sepia">
+      <!-- Reading Progress Bar -->
+      <div class="h-1 w-full bg-black/10 shrink-0">
+        <div id="reader-progress" class="h-full bg-[#9A5524] transition-[width] duration-150" style="width: 0%"></div>
+      </div>
+
+      <!-- Reader Top Controls -->
+      <div class="px-4 sm:px-6 py-3 border-b reader-border flex flex-wrap items-center justify-between gap-2.5 shrink-0">
+        <div class="flex items-center gap-3 min-w-0">
+          <button
+            type="button"
+            onclick="toggleMobileToc()"
+            class="lg:hidden min-h-[38px] px-3 rounded-full border reader-border bg-transparent text-inherit text-[11px] font-semibold uppercase tracking-[0.12em] inline-flex items-center gap-1.5 cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/></svg>
+            <span>Daftar Bab</span>
+          </button>
+          <p id="reader-header-title" class="text-xs font-semibold uppercase tracking-[0.16em] truncate m-0"></p>
+          <span id="reader-progress-pct" class="hidden sm:inline-block text-[11px] font-mono reader-muted px-2 py-0.5 rounded-full reader-subtle-bg border">0%</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Font size controls -->
+          <div class="inline-flex items-center rounded-full border reader-border overflow-hidden">
+            <button type="button" onclick="adjustReaderFont(-1)" aria-label="Perkecil ukuran huruf" class="w-9 h-9 text-xs font-semibold hover:bg-black/5 cursor-pointer bg-transparent border-0 text-inherit">A-</button>
+            <button type="button" onclick="adjustReaderFont(1)" aria-label="Perbesar ukuran huruf" class="w-9 h-9 text-xs font-semibold hover:bg-black/5 cursor-pointer bg-transparent border-0 border-l reader-border text-inherit">A+</button>
+          </div>
+
+          <!-- Reading Theme Switcher -->
+          <div class="inline-flex items-center gap-1.5 px-1" role="group" aria-label="Tema warna baca">
+            <button type="button" data-reader-theme="light" onclick="setReaderTheme('light')" aria-label="Tema terang" class="w-7 h-7 rounded-full bg-white border border-neutral-300 cursor-pointer"></button>
+            <button type="button" data-reader-theme="sepia" onclick="setReaderTheme('sepia')" aria-label="Tema kertas sepia" class="w-7 h-7 rounded-full bg-[#EFE4D6] border border-[#C9B49B] cursor-pointer"></button>
+            <button type="button" data-reader-theme="dark" onclick="setReaderTheme('dark')" aria-label="Tema gelap" class="w-7 h-7 rounded-full bg-[#1C1A18] border border-neutral-600 cursor-pointer"></button>
+          </div>
+
+          <!-- Bookmark toggle -->
+          <button
+            id="reader-bookmark-btn"
+            type="button"
+            class="min-h-[38px] px-3 rounded-full border reader-border inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer bg-transparent text-inherit hover:border-[#9A5524]"
+          ></button>
+
+          <!-- Close button -->
+          <button
+            id="reader-close-btn"
+            type="button"
+            onclick="closeBookReader()"
+            aria-label="Tutup ruang baca"
+            class="w-10 h-10 rounded-full border reader-border inline-flex items-center justify-center cursor-pointer bg-transparent text-inherit hover:bg-black/10"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Reader Mode Tabs Bar -->
+      <div class="px-4 sm:px-6 border-b reader-border flex items-center gap-2 overflow-x-auto shrink-0" role="tablist" aria-label="Mode baca rangkuman">
+        <button type="button" role="tab" data-reader-tab="chapters" aria-selected="true" onclick="setReaderTab('chapters')" class="reader-tab">Ringkasan Per Bab</button>
+        <button type="button" role="tab" data-reader-tab="overview" aria-selected="false" onclick="setReaderTab('overview')" class="reader-tab">Glosarium &amp; Kutipan</button>
+        <button type="button" role="tab" data-reader-tab="notes" aria-selected="false" onclick="setReaderTab('notes')" class="reader-tab">Aksi &amp; Catatan Saya</button>
+      </div>
+
+      <!-- Mobile Collapsible Chapter TOC Dropdown -->
+      <div id="mobile-toc-dropdown" class="hidden lg:hidden max-h-60 overflow-y-auto p-4 border-b reader-sidebar-bg shrink-0">
+        <div id="mobile-toc-list"></div>
+      </div>
+
+      <!-- Two-Column Reader Workspace (Sidebar TOC + Scrollable Reading Sanctuary) -->
+      <div class="flex flex-1 min-h-0 overflow-hidden">
+        <aside aria-label="Daftar Bab" class="hidden lg:flex flex-col w-72 shrink-0 border-r reader-sidebar-bg overflow-hidden">
+          <div class="px-4 py-3 border-b reader-border">
+            <p class="text-[11px] uppercase tracking-[0.18em] font-bold text-[#9A5524] m-0">Daftar Bab Lengkap</p>
+            <p id="reader-toc-progress" class="text-xs reader-muted mt-0.5 m-0">0 bab selesai</p>
+          </div>
+          <div id="reader-toc-list" class="p-3 overflow-y-auto flex-1"></div>
+        </aside>
+
+        <div id="reader-scroll-body" class="p-5 sm:p-9 overflow-y-auto flex-1 min-w-0">
+          <div id="reader-content" class="max-w-3xl mx-auto"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTHOR PHILOSOPHY MODAL ("Kenal Lebih Dekat") -->
+  <div id="story-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="story-modal-title" aria-hidden="true">
+    <div class="modal-panel modal-panel-compact bg-[#11100F] text-[#F7F3EF] border border-white/15">
+      <div class="px-6 py-4 border-b border-white/10 flex items-center justify-between">
+        <span class="text-xs uppercase tracking-[0.2em] text-[#E5B486] font-semibold">Profil Penulis</span>
+        <button id="story-close-btn" type="button" onclick="closeStoryModal()" aria-label="Tutup profil penulis" class="w-10 h-10 rounded-full border border-white/20 text-white inline-flex items-center justify-center hover:bg-white/10 cursor-pointer bg-transparent">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-9 overflow-y-auto space-y-5">
+        <div class="flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+          <img src="assets/natural-author.jpg" alt="Jimmy Setiawan di ruang baca" class="w-28 h-36 object-cover rounded-sm border border-white/15 shrink-0" />
+          <div>
+            <h2 id="story-modal-title" class="font-display text-3xl sm:text-4xl text-white">Mengapa Saya Merangkum Buku?</h2>
+            <p class="text-xs uppercase tracking-[0.16em] text-[#E5B486] mt-1">Jimmy Setiawan · Author &amp; Book Summarizer</p>
+          </div>
+        </div>
+        <p class="font-reading text-base leading-[1.85] text-[#D7CCC3]">
+          Banyak buku luar biasa yang mampu mengubah cara kita memandang sejarah, teknologi, dan kemanusiaan sering kali terhenti di halaman ke-30 karena kesibukan harian atau ketebalan babnya.
+        </p>
+        <p class="font-reading text-base leading-[1.85] text-[#D7CCC3]">
+          Saya mulai menulis catatan rangkuman bukan untuk menggantikan pengalaman membaca buku secara utuh, melainkan sebagai <strong class="text-white">jembatan literasi</strong> — membantu para pencinta buku menelusuri gagasan inti karya-karya besar seperti Yuval Noah Harari hingga Daniel C. Dennett secara jernih, terstruktur, dan memantik rasa ingin tahu untuk terus membaca.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- READING LIST SLIDE-OVER DRAWER -->
+  <div id="bookmark-drawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="px-6 py-5 border-b border-[#E6DBD3] flex items-center justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#9A5524] font-semibold">Koleksi Pribadi</p>
+          <h2 id="drawer-title" class="font-display text-2xl text-[#141210]">Daftar Baca Tersimpan</h2>
+        </div>
+        <button id="drawer-close-btn" type="button" onclick="closeBookmarkDrawer()" aria-label="Tutup daftar baca" class="w-10 h-10 rounded-full border border-[#E6DBD3] text-[#141210] inline-flex items-center justify-center hover:bg-[#FAF5F1] cursor-pointer bg-transparent">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+      <div id="drawer-list" class="p-6 overflow-y-auto flex-1 space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-notice" class="toast-notice" role="status" aria-live="polite"></div>
+
+  <script src="summaries-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
